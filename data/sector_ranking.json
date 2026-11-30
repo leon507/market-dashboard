@@ -2,8 +2,40 @@
   "sections": [
     [
       {
+        "name": "其他数字媒体",
+        "changePct": "13.31",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
         "name": "半导体设备",
-        "changePct": "17.6",
+        "changePct": "10.42",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "机器人",
+        "changePct": "9.89",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "机床工具",
+        "changePct": "9.89",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "集成电路封测",
+        "changePct": "8.68",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -11,39 +43,7 @@
       },
       {
         "name": "半导体材料",
-        "changePct": "16.57",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "集成电路制造",
-        "changePct": "16.49",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "半导体",
-        "changePct": "15.0",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "电子化学品Ⅲ",
-        "changePct": "14.74",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "电子化学品Ⅱ",
-        "changePct": "14.74",
+        "changePct": "8.59",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -53,15 +53,23 @@
     [
       {
         "name": "高带宽内存",
-        "changePct": "15.44",
+        "changePct": "10.25",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "华为欧拉",
-        "changePct": "15.43",
+        "name": "机器人执行器",
+        "changePct": "9.23",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日首板",
+        "changePct": "8.81",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -69,31 +77,23 @@
       },
       {
         "name": "光刻机",
-        "changePct": "14.76",
+        "changePct": "8.78",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "大基金持股",
-        "changePct": "14.44",
+        "name": "昨日涨停_含一字",
+        "changePct": "8.66",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "中芯概念",
-        "changePct": "14.32",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "先进封装",
-        "changePct": "14.03",
+        "name": "昨日涨停",
+        "changePct": "8.64",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -103,34 +103,34 @@
     [
       {
         "name": "电子",
-        "changePct": "12.48",
+        "changePct": "6.4",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "4618951.48",
+        "mainNetInflow": "1926274.25",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
         "name": "半导体",
-        "changePct": "15.0",
+        "changePct": "7.6",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "2382418.15",
+        "mainNetInflow": "1274664.96",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "通信",
-        "changePct": "10.6",
+        "name": "机械设备",
+        "changePct": "5.83",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "1628419.99",
+        "mainNetInflow": "897141.27",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
