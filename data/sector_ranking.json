@@ -2,48 +2,48 @@
   "sections": [
     [
       {
+        "name": "民爆制品",
+        "changePct": "7.96",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "其他化学原料",
+        "changePct": "4.48",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "聚氨酯",
+        "changePct": "3.46",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "白银",
+        "changePct": "3.45",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
         "name": "横向通用软件",
-        "changePct": "5.93",
+        "changePct": "3.3",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "其他数字媒体",
-        "changePct": "5.24",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "IT服务Ⅲ",
-        "changePct": "4.93",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "changePct": "4.93",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "通信应用增值服务",
-        "changePct": "4.78",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "通信工程及服务",
-        "changePct": "4.54",
+        "name": "氟化工",
+        "changePct": "3.28",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -52,48 +52,48 @@
     ],
     [
       {
-        "name": "华为欧拉",
-        "changePct": "6.96",
+        "name": "民爆概念",
+        "changePct": "5.86",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "华为昇腾",
-        "changePct": "6.96",
+        "name": "昨日打二板以上表现",
+        "changePct": "5.79",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "IPv6",
-        "changePct": "6.84",
+        "name": "熔盐储能",
+        "changePct": "3.89",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "VPN",
-        "changePct": "6.84",
+        "name": "环氧丙烷",
+        "changePct": "3.54",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "时空大数据",
-        "changePct": "6.29",
+        "name": "国资云概念",
+        "changePct": "2.92",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "MLOps概念",
-        "changePct": "5.94",
+        "name": "数据安全",
+        "changePct": "2.9",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -102,35 +102,35 @@
     ],
     [
       {
-        "name": "计算机",
-        "changePct": "4.23",
+        "name": "机械设备",
+        "changePct": "1.06",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "527929.37",
+        "mainNetInflow": "97479.94",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "电子",
-        "changePct": "2.66",
+        "name": "通用设备",
+        "changePct": "1.08",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "395675.65",
+        "mainNetInflow": "84613.01",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "IT服务Ⅲ",
-        "changePct": "4.9",
+        "name": "有色金属",
+        "changePct": "0.88",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "331137.46",
+        "mainNetInflow": "64337.09",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
