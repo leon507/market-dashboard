@@ -3,39 +3,7 @@
     [
       {
         "name": "民爆制品",
-        "changePct": "7.96",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "其他化学原料",
-        "changePct": "4.48",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "聚氨酯",
-        "changePct": "3.46",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "白银",
-        "changePct": "3.45",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "横向通用软件",
-        "changePct": "3.3",
+        "changePct": "8.58",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -43,7 +11,39 @@
       },
       {
         "name": "氟化工",
-        "changePct": "3.28",
+        "changePct": "6.22",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "其他化学原料",
+        "changePct": "5.06",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "学历教育",
+        "changePct": "4.27",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "钛白粉",
+        "changePct": "3.66",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "聚氨酯",
+        "changePct": "3.49",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -53,15 +53,23 @@
     [
       {
         "name": "民爆概念",
-        "changePct": "5.86",
+        "changePct": "5.69",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "昨日打二板以上表现",
-        "changePct": "5.79",
+        "name": "氦气概念",
+        "changePct": "5.02",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "工业气体",
+        "changePct": "4.57",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -69,7 +77,15 @@
       },
       {
         "name": "熔盐储能",
-        "changePct": "3.89",
+        "changePct": "3.95",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "PVDF概念",
+        "changePct": "3.81",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -77,23 +93,7 @@
       },
       {
         "name": "环氧丙烷",
-        "changePct": "3.54",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "国资云概念",
-        "changePct": "2.92",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "数据安全",
-        "changePct": "2.9",
+        "changePct": "3.5",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -102,35 +102,35 @@
     ],
     [
       {
-        "name": "机械设备",
-        "changePct": "1.06",
+        "name": "基础化工",
+        "changePct": "2.01",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "97479.94",
+        "mainNetInflow": "202683.85",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "通用设备",
-        "changePct": "1.08",
+        "name": "化学制品",
+        "changePct": "2.87",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "84613.01",
+        "mainNetInflow": "174441.19",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "有色金属",
-        "changePct": "0.88",
+        "name": "电子化学品Ⅱ",
+        "changePct": "2.61",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "64337.09",
+        "mainNetInflow": "137435.04",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
