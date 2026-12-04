@@ -2,16 +2,8 @@
   "sections": [
     [
       {
-        "name": "种子",
-        "changePct": "3.7",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "水产养殖",
-        "changePct": "2.94",
+        "name": "涂料",
+        "changePct": "1.95",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -19,7 +11,7 @@
       },
       {
         "name": "白酒Ⅲ",
-        "changePct": "2.59",
+        "changePct": "1.85",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -27,7 +19,7 @@
       },
       {
         "name": "白酒Ⅱ",
-        "changePct": "2.59",
+        "changePct": "1.85",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -35,15 +27,23 @@
       },
       {
         "name": "冰洗",
-        "changePct": "1.77",
+        "changePct": "1.73",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "种植业",
-        "changePct": "1.7",
+        "name": "纺织鞋类制造",
+        "changePct": "1.69",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "种子",
+        "changePct": "1.45",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
