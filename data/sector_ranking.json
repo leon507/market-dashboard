@@ -2,8 +2,16 @@
   "sections": [
     [
       {
+        "name": "人力资源服务",
+        "changePct": "6.58",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
         "name": "白酒Ⅲ",
-        "changePct": "2.13",
+        "changePct": "4.22",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -11,7 +19,23 @@
       },
       {
         "name": "白酒Ⅱ",
-        "changePct": "2.13",
+        "changePct": "4.22",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "医美服务",
+        "changePct": "4.09",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "餐饮",
+        "changePct": "3.79",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -19,31 +43,7 @@
       },
       {
         "name": "冰洗",
-        "changePct": "1.95",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "涂料",
-        "changePct": "1.86",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "国有大型银行Ⅲ",
-        "changePct": "1.76",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "白色家电",
-        "changePct": "1.48",
+        "changePct": "3.44",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -51,40 +51,6 @@
       }
     ],
     [],
-    [
-      {
-        "name": "彩电",
-        "changePct": "1.06",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--",
-        "mainNetInflow": "114654.2",
-        "mainNetInflow5d": "0.0",
-        "upDownRatio": "--"
-      },
-      {
-        "name": "黑色家电",
-        "changePct": "-1.1",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--",
-        "mainNetInflow": "111900.54",
-        "mainNetInflow5d": "0.0",
-        "upDownRatio": "--"
-      },
-      {
-        "name": "农林牧渔",
-        "changePct": "-2.04",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--",
-        "mainNetInflow": "99578.01",
-        "mainNetInflow5d": "0.0",
-        "upDownRatio": "--"
-      }
-    ]
+    []
   ]
 }
