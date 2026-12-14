@@ -2,98 +2,48 @@
   "sections": [
     [
       {
-        "name": "其他养殖",
-        "changePct": "8.46",
+        "name": "输变电设备",
+        "changePct": "4.55",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "院线",
-        "changePct": "5.14",
+        "name": "综合乘用车",
+        "changePct": "4.31",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "人工景区",
-        "changePct": "4.76",
+        "name": "热力服务",
+        "changePct": "3.87",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "清洁小家电",
-        "changePct": "4.73",
+        "name": "乘用车",
+        "changePct": "3.84",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "蓄电池及其他电池",
-        "changePct": "4.64",
+        "name": "光伏主材",
+        "changePct": "3.55",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "鞋帽及其他",
-        "changePct": "4.35",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      }
-    ],
-    [
-      {
-        "name": "社区团购",
-        "changePct": "2.66",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "户外露营",
-        "changePct": "2.58",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "地摊经济",
-        "changePct": "2.49",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "调味品概念",
-        "changePct": "2.48",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "净水概念",
-        "changePct": "2.45",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "冰雪经济",
-        "changePct": "2.41",
+        "name": "公路货运",
+        "changePct": "2.9",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -102,35 +52,85 @@
     ],
     [
       {
-        "name": "电力",
-        "changePct": "1.61",
+        "name": "昨日首板",
+        "changePct": "3.72",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日涨停_含一字",
+        "changePct": "3.25",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日涨停",
+        "changePct": "3.11",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日连板_含一字",
+        "changePct": "3.07",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "地热能",
+        "changePct": "3.07",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "汽车整车",
+        "changePct": "2.69",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      }
+    ],
+    [
+      {
+        "name": "汽车",
+        "changePct": "1.62",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "178659.4",
+        "mainNetInflow": "352955.57",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "半导体设备",
-        "changePct": "-3.7",
+        "name": "电力设备",
+        "changePct": "1.47",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "175193.47",
+        "mainNetInflow": "289109.45",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "公用事业",
-        "changePct": "1.59",
+        "name": "汽车零部件",
+        "changePct": "1.57",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "162673.15",
+        "mainNetInflow": "191915.86",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
