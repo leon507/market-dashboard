@@ -2,47 +2,47 @@
   "sections": [
     [
       {
-        "name": "输变电设备",
-        "changePct": "4.55",
+        "name": "空调",
+        "changePct": "3.62",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "综合乘用车",
-        "changePct": "4.31",
+        "name": "电机Ⅲ",
+        "changePct": "3.54",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "热力服务",
-        "changePct": "3.87",
+        "name": "电机Ⅱ",
+        "changePct": "3.54",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "乘用车",
-        "changePct": "3.84",
+        "name": "锂电专用设备",
+        "changePct": "3.45",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "光伏主材",
-        "changePct": "3.55",
+        "name": "半导体设备",
+        "changePct": "3.3",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "公路货运",
+        "name": "纺织鞋类制造",
         "changePct": "2.9",
         "turnoverRate": "0",
         "changePct5d": "0",
@@ -52,48 +52,48 @@
     ],
     [
       {
-        "name": "昨日首板",
-        "changePct": "3.72",
+        "name": "高带宽内存",
+        "changePct": "2.22",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "昨日涨停_含一字",
-        "changePct": "3.25",
+        "name": "机器人执行器",
+        "changePct": "2.2",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "昨日涨停",
-        "changePct": "3.11",
+        "name": "历史新高",
+        "changePct": "1.82",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "昨日连板_含一字",
-        "changePct": "3.07",
+        "name": "减速器",
+        "changePct": "1.82",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "地热能",
-        "changePct": "3.07",
+        "name": "智能音箱",
+        "changePct": "1.8",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "汽车整车",
-        "changePct": "2.69",
+        "name": "百元股",
+        "changePct": "1.62",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -102,35 +102,35 @@
     ],
     [
       {
+        "name": "半导体",
+        "changePct": "1.79",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--",
+        "mainNetInflow": "326848.69",
+        "mainNetInflow5d": "0.0",
+        "upDownRatio": "--"
+      },
+      {
+        "name": "电子",
+        "changePct": "0.76",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--",
+        "mainNetInflow": "183671.24",
+        "mainNetInflow5d": "0.0",
+        "upDownRatio": "--"
+      },
+      {
         "name": "汽车",
-        "changePct": "1.62",
+        "changePct": "1.03",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "352955.57",
-        "mainNetInflow5d": "0.0",
-        "upDownRatio": "--"
-      },
-      {
-        "name": "电力设备",
-        "changePct": "1.47",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--",
-        "mainNetInflow": "289109.45",
-        "mainNetInflow5d": "0.0",
-        "upDownRatio": "--"
-      },
-      {
-        "name": "汽车零部件",
-        "changePct": "1.57",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--",
-        "mainNetInflow": "191915.86",
+        "mainNetInflow": "155425.51",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
