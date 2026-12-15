@@ -2,24 +2,8 @@
   "sections": [
     [
       {
-        "name": "空调",
-        "changePct": "3.62",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "电机Ⅲ",
-        "changePct": "3.54",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "电机Ⅱ",
-        "changePct": "3.54",
+        "name": "半导体设备",
+        "changePct": "3.87",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -27,15 +11,31 @@
       },
       {
         "name": "锂电专用设备",
-        "changePct": "3.45",
+        "changePct": "3.62",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "半导体设备",
-        "changePct": "3.3",
+        "name": "空调",
+        "changePct": "3.53",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "电机Ⅲ",
+        "changePct": "3.42",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "电机Ⅱ",
+        "changePct": "3.42",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -43,7 +43,7 @@
       },
       {
         "name": "纺织鞋类制造",
-        "changePct": "2.9",
+        "changePct": "3.0",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -53,7 +53,7 @@
     [
       {
         "name": "高带宽内存",
-        "changePct": "2.22",
+        "changePct": "2.49",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -61,7 +61,15 @@
       },
       {
         "name": "机器人执行器",
-        "changePct": "2.2",
+        "changePct": "1.98",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "光刻机",
+        "changePct": "1.69",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -69,23 +77,15 @@
       },
       {
         "name": "历史新高",
-        "changePct": "1.82",
+        "changePct": "1.67",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "减速器",
-        "changePct": "1.82",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "智能音箱",
-        "changePct": "1.8",
+        "name": "中芯概念",
+        "changePct": "1.66",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -103,34 +103,34 @@
     [
       {
         "name": "半导体",
-        "changePct": "1.79",
+        "changePct": "1.82",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "326848.69",
+        "mainNetInflow": "432487.42",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
         "name": "电子",
-        "changePct": "0.76",
+        "changePct": "0.75",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "183671.24",
+        "mainNetInflow": "299051.75",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "汽车",
-        "changePct": "1.03",
+        "name": "通信网络设备及器件",
+        "changePct": "-0.1",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "155425.51",
+        "mainNetInflow": "224772.81",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
