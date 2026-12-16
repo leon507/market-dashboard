@@ -3,7 +3,7 @@
     [
       {
         "name": "教育运营及其他",
-        "changePct": "5.86",
+        "changePct": "5.25",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -11,23 +11,15 @@
       },
       {
         "name": "果蔬加工",
-        "changePct": "3.97",
+        "changePct": "3.65",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "硅料硅片",
-        "changePct": "3.25",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "半导体设备",
-        "changePct": "3.05",
+        "name": "通信线缆及配套",
+        "changePct": "2.41",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -35,15 +27,23 @@
       },
       {
         "name": "锂",
-        "changePct": "2.99",
+        "changePct": "2.38",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "印制电路板",
-        "changePct": "2.73",
+        "name": "机器人",
+        "changePct": "2.01",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "管材",
+        "changePct": "1.89",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -52,16 +52,8 @@
     ],
     [
       {
-        "name": "智能音箱",
-        "changePct": "2.91",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
         "name": "机器人执行器",
-        "changePct": "2.83",
+        "changePct": "3.18",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -69,7 +61,7 @@
       },
       {
         "name": "昨日成交前十",
-        "changePct": "2.82",
+        "changePct": "2.59",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -77,29 +69,71 @@
       },
       {
         "name": "PLC概念",
-        "changePct": "2.5",
+        "changePct": "2.38",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "光通信模块",
-        "changePct": "2.48",
+        "name": "智能音箱",
+        "changePct": "2.18",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "荣耀概念",
-        "changePct": "2.22",
+        "name": "3D摄像头",
+        "changePct": "2.02",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "3D玻璃",
+        "changePct": "1.81",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       }
     ],
-    []
+    [
+      {
+        "name": "通信设备",
+        "changePct": "1.15",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--",
+        "mainNetInflow": "601974.45",
+        "mainNetInflow5d": "0.0",
+        "upDownRatio": "--"
+      },
+      {
+        "name": "通信",
+        "changePct": "0.68",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--",
+        "mainNetInflow": "566814.44",
+        "mainNetInflow5d": "0.0",
+        "upDownRatio": "--"
+      },
+      {
+        "name": "通信网络设备及器件",
+        "changePct": "1.31",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--",
+        "mainNetInflow": "487483.42",
+        "mainNetInflow5d": "0.0",
+        "upDownRatio": "--"
+      }
+    ]
   ]
 }
