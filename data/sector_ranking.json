@@ -2,48 +2,48 @@
   "sections": [
     [
       {
-        "name": "教育运营及其他",
-        "changePct": "5.25",
+        "name": "其他医疗服务",
+        "changePct": "3.89",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "果蔬加工",
-        "changePct": "3.65",
+        "name": "诊断服务",
+        "changePct": "3.22",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "通信线缆及配套",
-        "changePct": "2.41",
+        "name": "横向通用软件",
+        "changePct": "3.06",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "锂",
-        "changePct": "2.38",
+        "name": "品牌消费电子",
+        "changePct": "2.86",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "机器人",
-        "changePct": "2.01",
+        "name": "其他专业服务",
+        "changePct": "2.81",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "管材",
-        "changePct": "1.89",
+        "name": "其他通信设备",
+        "changePct": "2.61",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -52,85 +52,85 @@
     ],
     [
       {
-        "name": "机器人执行器",
-        "changePct": "3.18",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "昨日成交前十",
-        "changePct": "2.59",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "PLC概念",
-        "changePct": "2.38",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
         "name": "智能音箱",
-        "changePct": "2.18",
+        "changePct": "4.25",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "3D摄像头",
-        "changePct": "2.02",
+        "name": "IPv6",
+        "changePct": "3.86",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "3D玻璃",
+        "name": "昨日连板_含一字",
+        "changePct": "3.86",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "VPN",
+        "changePct": "2.74",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "数据安全",
+        "changePct": "2.69",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "电子身份证",
+        "changePct": "2.46",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      }
+    ],
+    [
+      {
+        "name": "通信",
+        "changePct": "1.61",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--",
+        "mainNetInflow": "375826.38",
+        "mainNetInflow5d": "0.0",
+        "upDownRatio": "--"
+      },
+      {
+        "name": "通信设备",
         "changePct": "1.81",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
-        "leadStock": "--"
-      }
-    ],
-    [
-      {
-        "name": "通信设备",
-        "changePct": "1.15",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "601974.45",
+        "mainNetInflow": "355712.15",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "通信",
-        "changePct": "0.68",
+        "name": "元件",
+        "changePct": "1.1",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "566814.44",
-        "mainNetInflow5d": "0.0",
-        "upDownRatio": "--"
-      },
-      {
-        "name": "通信网络设备及器件",
-        "changePct": "1.31",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--",
-        "mainNetInflow": "487483.42",
+        "mainNetInflow": "256543.18",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
