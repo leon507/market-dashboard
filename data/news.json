@@ -1,8 +1,56 @@
 [
   {
+    "news_id": "202612223961512614",
+    "news_title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益",
+    "rank": "1",
+    "publish_time": 1797975093,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612223961500637",
+    "news_title": "金科股份：收到终止上市事先告知书 12月23日起停牌",
+    "rank": "2",
+    "publish_time": 1797974114,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612223961497276",
+    "news_title": "国际油价快速走高 WTI原油期货涨4%",
+    "rank": "3",
+    "publish_time": 1797973895,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612223961489118",
+    "news_title": "胡塞武装称袭击沙特多个目标",
+    "rank": "4",
+    "publish_time": 1797973676,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
     "news_id": "202612223961439523",
     "news_title": "追觅俞浩：感谢京东 深刻反思 不辜负每一份信任",
-    "rank": "1",
+    "rank": "5",
     "publish_time": 1797970039,
     "source": "东方财富",
     "news_type": 1,
@@ -14,7 +62,7 @@
   {
     "news_id": "202612223961428889",
     "news_title": "知情人士：京东注资追觅系经中间人牵线 金额约20亿元",
-    "rank": "2",
+    "rank": "6",
     "publish_time": 1797968885,
     "source": "东方财富",
     "news_type": 1,
@@ -26,7 +74,7 @@
   {
     "news_id": "202612223961363149",
     "news_title": "源杰科技：收到约24.6亿元大功率激光器芯片订单",
-    "rank": "3",
+    "rank": "7",
     "publish_time": 1797964539,
     "source": "东方财富",
     "news_type": 1,
@@ -38,7 +86,7 @@
   {
     "news_id": "202612223961361727",
     "news_title": "追觅供应商：京东注资后继续合作没问题 供货条件仍会收紧",
-    "rank": "4",
+    "rank": "8",
     "publish_time": 1797964351,
     "source": "东方财富",
     "news_type": 1,
@@ -50,7 +98,7 @@
   {
     "news_id": "202612223961358885",
     "news_title": "英伟达美股盘前跌超5%！欧洲芯片股大幅下挫",
-    "rank": "5",
+    "rank": "9",
     "publish_time": 1797964044,
     "source": "东方财富",
     "news_type": 1,
@@ -62,7 +110,7 @@
   {
     "news_id": "202612223961351794",
     "news_title": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了",
-    "rank": "6",
+    "rank": "10",
     "publish_time": 1797963384,
     "source": "东方财富",
     "news_type": 1,
@@ -74,7 +122,7 @@
   {
     "news_id": "202612223961313145",
     "news_title": "京东宣布向追觅科技注资",
-    "rank": "7",
+    "rank": "11",
     "publish_time": 1797959548,
     "source": "东方财富",
     "news_type": 1,
@@ -86,7 +134,7 @@
   {
     "news_id": "202612223961303458",
     "news_title": "多项政策举措出台 鼓励民营企业参与国家重大项目建设",
-    "rank": "8",
+    "rank": "12",
     "publish_time": 1797959024,
     "source": "东方财富",
     "news_type": 1,
@@ -98,7 +146,7 @@
   {
     "news_id": "202612223961259849",
     "news_title": "12月22日港股收盘：恒指涨0.07% 恒生科技指数跌2.66%",
-    "rank": "9",
+    "rank": "13",
     "publish_time": 1797955821,
     "source": "东方财富",
     "news_type": 1,
@@ -110,7 +158,7 @@
   {
     "news_id": "202612223961240551",
     "news_title": "阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营",
-    "rank": "10",
+    "rank": "14",
     "publish_time": 1797955022,
     "source": "东方财富",
     "news_type": 1,
@@ -122,7 +170,7 @@
   {
     "news_id": "202612223961239276",
     "news_title": "12月22日涨停复盘：36只股涨停 粤宏远4连板",
-    "rank": "11",
+    "rank": "15",
     "publish_time": 1797954968,
     "source": "东方财富",
     "news_type": 1,
@@ -134,7 +182,7 @@
   {
     "news_id": "202612223961236312",
     "news_title": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥",
-    "rank": "12",
+    "rank": "16",
     "publish_time": 1797954361,
     "source": "东方财富",
     "news_type": 1,
@@ -146,7 +194,7 @@
   {
     "news_id": "202612223961237594",
     "news_title": "恩捷股份匈牙利工厂二审“翻盘” 环保停产令被撤销",
-    "rank": "13",
+    "rank": "17",
     "publish_time": 1797954323,
     "source": "东方财富",
     "news_type": 1,
@@ -158,7 +206,7 @@
   {
     "news_id": "202612223961236767",
     "news_title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
-    "rank": "14",
+    "rank": "18",
     "publish_time": 1797954281,
     "source": "东方财富",
     "news_type": 1,
@@ -170,7 +218,7 @@
   {
     "news_id": "202612223961229635",
     "news_title": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应",
-    "rank": "15",
+    "rank": "19",
     "publish_time": 1797953508,
     "source": "东方财富",
     "news_type": 1,
@@ -182,7 +230,7 @@
   {
     "news_id": "202612223961219890",
     "news_title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
-    "rank": "16",
+    "rank": "20",
     "publish_time": 1797952219,
     "source": "东方财富",
     "news_type": 1,
@@ -194,7 +242,7 @@
   {
     "news_id": "202612223961214660",
     "news_title": "A股三大指数集体收跌 稀土与白酒板块逆市走强",
-    "rank": "17",
+    "rank": "21",
     "publish_time": 1797951608,
     "source": "东方财富",
     "news_type": 1,
@@ -206,7 +254,7 @@
   {
     "news_id": "202612223961221430",
     "news_title": "高盛大摩双双唱多美股：“圣诞老人”行情将至 尤其看好AI半导体",
-    "rank": "18",
+    "rank": "22",
     "publish_time": 1797951480,
     "source": "东方财富",
     "news_type": 1,
@@ -218,7 +266,7 @@
   {
     "news_id": "202612223961188429",
     "news_title": "午后多只宽基ETF显著放量 沪深300ETF华泰柏瑞10分钟成交超20亿",
-    "rank": "19",
+    "rank": "23",
     "publish_time": 1797949306,
     "source": "东方财富",
     "news_type": 1,
@@ -230,7 +278,7 @@
   {
     "news_id": "202612223961187381",
     "news_title": "欧盟将中国对欧盟乳制品反补贴措施诉至世贸争端解决机制 商务部回应",
-    "rank": "20",
+    "rank": "24",
     "publish_time": 1797949169,
     "source": "东方财富",
     "news_type": 1,
@@ -242,7 +290,7 @@
   {
     "news_id": "202612223961179252",
     "news_title": "百万一针CAR-T再迎利好：医疗服务价格项目纳入医保 医院和患者将如何受益？",
-    "rank": "21",
+    "rank": "25",
     "publish_time": 1797948722,
     "source": "东方财富",
     "news_type": 1,
@@ -254,7 +302,7 @@
   {
     "news_id": "202612223961172026",
     "news_title": "美国会审议通过《2026年出口管制现代化法案》 商务部回应",
-    "rank": "22",
+    "rank": "26",
     "publish_time": 1797945714,
     "source": "东方财富",
     "news_type": 1,
@@ -266,7 +314,7 @@
   {
     "news_id": "202612223961171297",
     "news_title": "房地产板块局部回暖 我爱我家涨停",
-    "rank": "23",
+    "rank": "27",
     "publish_time": 1797945313,
     "source": "东方财富",
     "news_type": 1,
@@ -278,7 +326,7 @@
   {
     "news_id": "202612223961151331",
     "news_title": "欧央行也没招？网络攻击席卷金融业 官员呼吁民众持有现金",
-    "rank": "24",
+    "rank": "28",
     "publish_time": 1797944760,
     "source": "东方财富",
     "news_type": 1,
@@ -290,7 +338,7 @@
   {
     "news_id": "202612223961161868",
     "news_title": "香港证监会连发三份通函 指向客户网络安全",
-    "rank": "25",
+    "rank": "29",
     "publish_time": 1797943080,
     "source": "东方财富",
     "news_type": 1,
@@ -302,56 +350,8 @@
   {
     "news_id": "202612223961146158",
     "news_title": "创业板指下跌1.88% 休闲食品领涨 海南板块走强",
-    "rank": "26",
-    "publish_time": 1797939056,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612223961136586",
-    "news_title": "AI交易明年崩盘？策略师：三重风险“压顶” 标普500恐暴跌30%、科技股50%！",
-    "rank": "27",
-    "publish_time": 1797937800,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612223961134398",
-    "news_title": "DUV光刻机要被禁！美国芯片管制法案获国会通过：331票赞成、0票反对",
-    "rank": "28",
-    "publish_time": 1797937481,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612223961094181",
-    "news_title": "讨论数分钟即散场 欧盟电动汽车“欧洲制造”规则谈判破裂",
-    "rank": "29",
-    "publish_time": 1797934925,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612223961098084",
-    "news_title": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
     "rank": "30",
-    "publish_time": 1797933362,
+    "publish_time": 1797939056,
     "source": "东方财富",
     "news_type": 1,
     "cont_type": 0,
