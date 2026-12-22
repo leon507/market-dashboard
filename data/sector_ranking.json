@@ -2,98 +2,48 @@
   "sections": [
     [
       {
-        "name": "横向通用软件",
-        "changePct": "10.06",
+        "name": "房产租赁经纪",
+        "changePct": "6.19",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "软件开发",
-        "changePct": "6.87",
+        "name": "零食",
+        "changePct": "4.19",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "视频媒体",
-        "changePct": "6.68",
+        "name": "稀土",
+        "changePct": "2.77",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "影视动漫制作",
-        "changePct": "6.21",
+        "name": "休闲食品",
+        "changePct": "2.55",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "医疗研发外包",
-        "changePct": "6.11",
+        "name": "钼",
+        "changePct": "2.22",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "诊断服务",
-        "changePct": "5.82",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      }
-    ],
-    [
-      {
-        "name": "数据安全",
-        "changePct": "8.45",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "MLOps概念",
-        "changePct": "8.11",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "VPN",
-        "changePct": "7.96",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "电子身份证",
-        "changePct": "7.6",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "Kimi概念",
-        "changePct": "7.54",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "华为欧拉",
-        "changePct": "7.28",
+        "name": "综合电商",
+        "changePct": "1.77",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -102,35 +52,85 @@
     ],
     [
       {
-        "name": "计算机",
-        "changePct": "5.35",
+        "name": "昨日连板",
+        "changePct": "4.39",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日连板_含一字",
+        "changePct": "3.85",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "历史新高",
+        "changePct": "1.42",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "轮毂电机",
+        "changePct": "1.19",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "机器人执行器",
+        "changePct": "1.18",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "免税概念",
+        "changePct": "1.14",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      }
+    ],
+    [
+      {
+        "name": "食品饮料",
+        "changePct": "1.01",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "1055633.66",
+        "mainNetInflow": "104567.52",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "软件开发",
-        "changePct": "6.87",
+        "name": "稀土",
+        "changePct": "2.77",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "515971.81",
+        "mainNetInflow": "91660.05",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "传媒",
-        "changePct": "4.26",
+        "name": "白酒Ⅲ",
+        "changePct": "1.69",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "434251.1",
+        "mainNetInflow": "88187.13",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
