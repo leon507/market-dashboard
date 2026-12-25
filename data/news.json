@@ -1,8 +1,80 @@
 [
   {
+    "news_id": "202612253964529182",
+    "news_title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+    "rank": "1",
+    "publish_time": 1798228359,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612253964500855",
+    "news_title": "证监会与央行、国资委、金融监管总局等部门交流：谋划出台更多增量政策",
+    "rank": "2",
+    "publish_time": 1798226875,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612253964473150",
+    "news_title": "长鑫科技：今日首次回购1352万股公司股份 耗资约5亿元",
+    "rank": "3",
+    "publish_time": 1798225310,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612253964467864",
+    "news_title": "国家邮政局对中通快递开展行政约谈",
+    "rank": "4",
+    "publish_time": 1798224789,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612253964423277",
+    "news_title": "央行：维护金融市场稳定运行 完善资本市场稳市机制 提供充足流动性保障",
+    "rank": "5",
+    "publish_time": 1798222527,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
+    "news_id": "202612253964422295",
+    "news_title": "央行：要继续实施适度宽松的货币政策 加强宏观政策统筹协调 提高政策效能",
+    "rank": "6",
+    "publish_time": 1798222276,
+    "source": "东方财富",
+    "news_type": 1,
+    "cont_type": 0,
+    "property": 0,
+    "has_video": 0,
+    "images": []
+  },
+  {
     "news_id": "202612253964412593",
     "news_title": "10019.28亿元！宽基指数ETF净流入正式突破万亿元",
-    "rank": "1",
+    "rank": "7",
     "publish_time": 1798220817,
     "source": "东方财富",
     "news_type": 1,
@@ -14,7 +86,7 @@
   {
     "news_id": "202612253964374870",
     "news_title": "类平准基金与央行工具如何协同稳市？三级传导链条已成",
-    "rank": "2",
+    "rank": "8",
     "publish_time": 1798217651,
     "source": "东方财富",
     "news_type": 1,
@@ -26,7 +98,7 @@
   {
     "news_id": "202612253964332779",
     "news_title": "马斯克称明年AI将全方面超越人类",
-    "rank": "3",
+    "rank": "9",
     "publish_time": 1798213742,
     "source": "东方财富",
     "news_type": 1,
@@ -38,7 +110,7 @@
   {
     "news_id": "202612253964323791",
     "news_title": "12月25日涨停复盘：29只股涨停 广东鸿图4连板",
-    "rank": "4",
+    "rank": "10",
     "publish_time": 1798212694,
     "source": "东方财富",
     "news_type": 1,
@@ -50,7 +122,7 @@
   {
     "news_id": "202612253964318387",
     "news_title": "外交部：中方已敦促美方不得推动芯片法案落地生效 否则中方必将坚决反制",
-    "rank": "5",
+    "rank": "11",
     "publish_time": 1798211928,
     "source": "东方财富",
     "news_type": 1,
@@ -62,7 +134,7 @@
   {
     "news_id": "202612253964307781",
     "news_title": "A股三大指数收跌 成交额仅1.23万亿 稀土板块逆市大涨",
-    "rank": "6",
+    "rank": "12",
     "publish_time": 1798210817,
     "source": "东方财富",
     "news_type": 1,
@@ -74,7 +146,7 @@
   {
     "news_id": "202612253964305325",
     "news_title": "招商银行回应“客户数据疑似被泄露”：不存在客户信息泄露的情况",
-    "rank": "7",
+    "rank": "13",
     "publish_time": 1798210328,
     "source": "东方财富",
     "news_type": 1,
@@ -86,7 +158,7 @@
   {
     "news_id": "202612253964301848",
     "news_title": "贵金属要起飞？资管大佬：这样的超卖“躺赢点” 本世纪以来仅有过两次",
-    "rank": "8",
+    "rank": "14",
     "publish_time": 1798210229,
     "source": "东方财富",
     "news_type": 1,
@@ -98,7 +170,7 @@
   {
     "news_id": "202612253964297052",
     "news_title": "AI芯片格局明年要“变天” 博通何以成为华尔街“团宠”？",
-    "rank": "9",
+    "rank": "15",
     "publish_time": 1798209428,
     "source": "东方财富",
     "news_type": 1,
@@ -109,8 +181,8 @@
   },
   {
     "news_id": "202612253964287017",
-    "news_title": "朱一明施财技：高位减持兆易创新44亿后 10亿增持",
-    "rank": "10",
+    "news_title": "兆易创新实控人本轮增持收官 累计耗资10.11亿",
+    "rank": "16",
     "publish_time": 1798207688,
     "source": "东方财富",
     "news_type": 1,
@@ -122,7 +194,7 @@
   {
     "news_id": "202612253964277670",
     "news_title": "高盛：到2028年整体存储产品价格将转为下降约15%",
-    "rank": "11",
+    "rank": "17",
     "publish_time": 1798206086,
     "source": "东方财富",
     "news_type": 1,
@@ -134,7 +206,7 @@
   {
     "news_id": "202612253964276639",
     "news_title": "三星电子、SK海力士狂发奖金 明年一季度预计达3000亿元",
-    "rank": "12",
+    "rank": "18",
     "publish_time": 1798205954,
     "source": "东方财富",
     "news_type": 1,
@@ -146,7 +218,7 @@
   {
     "news_id": "202612253964277020",
     "news_title": "高股息红利股持续活跃 招商港口等多股创历史新高",
-    "rank": "13",
+    "rank": "19",
     "publish_time": 1798205951,
     "source": "东方财富",
     "news_type": 1,
@@ -158,7 +230,7 @@
   {
     "news_id": "202612253964266528",
     "news_title": "AI涨价潮将退？高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
-    "rank": "14",
+    "rank": "20",
     "publish_time": 1798205220,
     "source": "东方财富",
     "news_type": 1,
@@ -170,7 +242,7 @@
   {
     "news_id": "202612253964255183",
     "news_title": "亚洲股市年终盘点：日韩涨幅均超两成 牛股也坐过山车",
-    "rank": "15",
+    "rank": "21",
     "publish_time": 1798202978,
     "source": "东方财富",
     "news_type": 1,
@@ -182,7 +254,7 @@
   {
     "news_id": "202612253964245840",
     "news_title": "财政部：2027年财政政策更加积极有效",
-    "rank": "16",
+    "rank": "22",
     "publish_time": 1798199001,
     "source": "东方财富",
     "news_type": 1,
@@ -194,7 +266,7 @@
   {
     "news_id": "202612253964242430",
     "news_title": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
-    "rank": "17",
+    "rank": "23",
     "publish_time": 1798198716,
     "source": "东方财富",
     "news_type": 1,
@@ -206,7 +278,7 @@
   {
     "news_id": "202612253964234943",
     "news_title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
-    "rank": "18",
+    "rank": "24",
     "publish_time": 1798198680,
     "source": "东方财富",
     "news_type": 1,
@@ -218,7 +290,7 @@
   {
     "news_id": "202612253964237877",
     "news_title": "金融危机以来第二次！华尔街明年预测“五花八门”：不确定性成关键词",
-    "rank": "19",
+    "rank": "25",
     "publish_time": 1798198260,
     "source": "东方财富",
     "news_type": 1,
@@ -230,7 +302,7 @@
   {
     "news_id": "202612253964240190",
     "news_title": "创业板指下跌1.52% 稀土永磁走强 大金融集体护盘",
-    "rank": "20",
+    "rank": "26",
     "publish_time": 1798198245,
     "source": "东方财富",
     "news_type": 1,
@@ -242,7 +314,7 @@
   {
     "news_id": "202612243963507466",
     "news_title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
-    "rank": "21",
+    "rank": "27",
     "publish_time": 1798196520,
     "source": "东方财富",
     "news_type": 1,
@@ -254,7 +326,7 @@
   {
     "news_id": "202612253964224388",
     "news_title": "美国收紧芯片出口管制后 二级GPU市场迎来供应冲击",
-    "rank": "22",
+    "rank": "28",
     "publish_time": 1798196341,
     "source": "东方财富",
     "news_type": 1,
@@ -266,7 +338,7 @@
   {
     "news_id": "202612253964197780",
     "news_title": "“大空头”逆势建仓英国最大房屋建筑商 曾靠做空美国楼市一战成名",
-    "rank": "23",
+    "rank": "29",
     "publish_time": 1798192966,
     "source": "东方财富",
     "news_type": 1,
@@ -278,80 +350,8 @@
   {
     "news_id": "202612253964150063",
     "news_title": "美国的出口管制，中国的突破阶梯 | 人民锐评",
-    "rank": "24",
-    "publish_time": 1798190290,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612253963969197",
-    "news_title": "美国经济衰退的“金丝雀”叫了！但这次华尔街执意不信邪",
-    "rank": "25",
-    "publish_time": 1798188679,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612253963961462",
-    "news_title": "什么信号？OpenAI要办“AI转型学院” 年薪超40万美元招募院长！",
-    "rank": "26",
-    "publish_time": 1798187373,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612253963722598",
-    "news_title": "特朗普称不会否决芯片管制法案 “可能引发诸多问题，但我会签”",
-    "rank": "27",
-    "publish_time": 1798184286,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612253963766461",
-    "news_title": "浙江宣传：搞好股市也是捂好千家万户的钱袋子",
-    "rank": "28",
-    "publish_time": 1798184138,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612253963704636",
-    "news_title": "头部公司年内相继调价 碳纤维高端产品需求旺盛",
-    "rank": "29",
-    "publish_time": 1798183440,
-    "source": "东方财富",
-    "news_type": 1,
-    "cont_type": 0,
-    "property": 0,
-    "has_video": 0,
-    "images": []
-  },
-  {
-    "news_id": "202612243963683855",
-    "news_title": "工行、农行合计2600亿元定增落地 发行价双双高于市价",
     "rank": "30",
-    "publish_time": 1798182059,
+    "publish_time": 1798190290,
     "source": "东方财富",
     "news_type": 1,
     "cont_type": 0,
