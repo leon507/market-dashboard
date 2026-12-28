@@ -2,98 +2,48 @@
   "sections": [
     [
       {
-        "name": "稀土",
-        "changePct": "5.12",
+        "name": "通信线缆及配套",
+        "changePct": "5.13",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "纺织鞋类制造",
-        "changePct": "3.45",
+        "name": "种子",
+        "changePct": "3.08",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "保险Ⅲ",
-        "changePct": "1.93",
+        "name": "玻纤制造",
+        "changePct": "3.04",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "保险Ⅱ",
-        "changePct": "1.93",
+        "name": "纺织服装设备",
+        "changePct": "2.58",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "横向通用软件",
-        "changePct": "1.69",
+        "name": "机床工具",
+        "changePct": "2.56",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--"
       },
       {
-        "name": "港口",
-        "changePct": "1.55",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      }
-    ],
-    [
-      {
-        "name": "昨日连板_含一字",
-        "changePct": "2.52",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "历史新高",
-        "changePct": "1.62",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "稀土永磁",
-        "changePct": "1.38",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "科创板做市商",
-        "changePct": "0.69",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "证金持股",
-        "changePct": "0.62",
-        "turnoverRate": "0",
-        "changePct5d": "0",
-        "changePct20d": "0",
-        "leadStock": "--"
-      },
-      {
-        "name": "券商概念",
-        "changePct": "0.29",
+        "name": "公路货运",
+        "changePct": "2.42",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
@@ -102,35 +52,85 @@
     ],
     [
       {
-        "name": "横向通用软件",
-        "changePct": "1.69",
+        "name": "昨日首板",
+        "changePct": "3.9",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "光纤概念",
+        "changePct": "1.93",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日涨停_含一字",
+        "changePct": "1.78",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "2026一季报扭亏",
+        "changePct": "1.7",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "昨日涨停",
+        "changePct": "1.54",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      },
+      {
+        "name": "航天航空",
+        "changePct": "1.5",
+        "turnoverRate": "0",
+        "changePct5d": "0",
+        "changePct20d": "0",
+        "leadStock": "--"
+      }
+    ],
+    [
+      {
+        "name": "通信设备",
+        "changePct": "0.93",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "149163.45",
+        "mainNetInflow": "212091.8",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "稀土",
-        "changePct": "5.12",
+        "name": "通信",
+        "changePct": "0.3",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "116380.63",
+        "mainNetInflow": "183776.0",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       },
       {
-        "name": "软件开发",
-        "changePct": "-1.63",
+        "name": "通信线缆及配套",
+        "changePct": "5.13",
         "turnoverRate": "0",
         "changePct5d": "0",
         "changePct20d": "0",
         "leadStock": "--",
-        "mainNetInflow": "96546.64",
+        "mainNetInflow": "177291.48",
         "mainNetInflow5d": "0.0",
         "upDownRatio": "--"
       }
